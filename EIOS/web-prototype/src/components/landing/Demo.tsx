@@ -7,11 +7,11 @@ export function Demo() {
     <section id="demo" className="fde-demo" aria-labelledby="fde-demo-title">
       <div className="fde-demo-head" data-reveal>
         <h2 id="fde-demo-title" className="fde-h2">
-          One case, start to finish.
+          One case, up to the second signature.
         </h2>
         <p className="fde-note">
           Twenty-two accounts share one login point, and $7,800 is waiting to leave. The recording follows the case from the map to
-          the evidence, the report and the freeze.
+          the evidence, the draft report and a freeze request, which then waits for a second person to approve it.
         </p>
       </div>
       <figure className="fde-demo-figure" data-reveal>

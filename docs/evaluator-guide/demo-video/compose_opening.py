@@ -5,6 +5,7 @@ Narration lines are placed at fixed starts (measured speech ends are in lengths.
 Usage: python3 compose_opening.py <work_dir> <slide-06.mp4> <out_silent.mp4>
 """
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -15,7 +16,7 @@ from PIL import Image, ImageDraw, ImageFont
 K = 1.5                                  # the layout below is written in 1280x720 units; K scales it to the 1080p master
 W, H, FPS = int(1280 * K), int(720 * K), 25
 S = lambda v: int(round(v * K))
-FONTS = Path("/private/tmp/claude-501/-Users-abdullahabtahi-Real-Time-Enterprise-Intelligence-Agent/43fd2efc-f165-4de7-bbe9-f8cae2f63279/scratchpad/fonts")
+FONTS = Path(os.environ["GUIDE_FONTS"])  # folder with Schibsted.ttf and JBMono.ttf
 GROUND, INK, SIG = (14, 17, 22), (236, 235, 230), (157, 183, 207)
 work, slide6, out = Path(sys.argv[1]), sys.argv[2], sys.argv[3]
 TOTAL = 34.8

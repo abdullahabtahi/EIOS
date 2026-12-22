@@ -6,6 +6,7 @@ so text stays sharp, and writes a silent H.264 mp4. Narration is muxed afterward
 Usage: python3 compose.py <slide2|...> <raw.webm> <events.json> <out.mp4>
 """
 import json
+import os
 import math
 import subprocess
 import sys
@@ -16,7 +17,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFont
 
 SRC_W, SRC_H = 1920, 1080
 OUT_W, OUT_H, FPS = 1280, 720, 25  # Playwright records at 25 fps; resampling to 30 duplicates frames and judders
-FONTS = Path("/private/tmp/claude-501/-Users-abdullahabtahi-Real-Time-Enterprise-Intelligence-Agent/43fd2efc-f165-4de7-bbe9-f8cae2f63279/scratchpad/fonts")
+FONTS = Path(os.environ["GUIDE_FONTS"])  # folder with Schibsted.ttf and JBMono.ttf
 SIG, GROUND, INK = (157, 183, 207), (14, 17, 22), (236, 235, 230)
 MOVE = 0.9  # seconds a camera move takes
 DISSOLVE = 0.35  # seconds to dissolve across a whole-screen flip

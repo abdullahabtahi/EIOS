@@ -11,6 +11,7 @@ plus <out>.segments.json (segment starts, lengths and the time-lapse stretches o
 Usage: python3 assemble.py <cards_dir> <out.mp4>
 """
 import json
+import os
 import re
 import subprocess
 import sys
@@ -22,7 +23,7 @@ HERE = Path(__file__).resolve().parent
 cards, out = Path(sys.argv[1]), Path(sys.argv[2])
 FPS = 25
 TARGET_SEG, TARGET_LUFS, XF, BED_GAIN = -20.5, -16.0, 0.4, 0.055
-FONTS = Path("/private/tmp/claude-501/-Users-abdullahabtahi-Real-Time-Enterprise-Intelligence-Agent/43fd2efc-f165-4de7-bbe9-f8cae2f63279/scratchpad/fonts")
+FONTS = Path(os.environ["GUIDE_FONTS"])  # folder with Schibsted.ttf and JBMono.ttf
 UP = "scale=1920:1080:flags=lanczos,unsharp=5:5:0.6:5:5:0.0"   # app clips: 720p recording to the 1080p master
 
 SEGMENTS = [   # (name, file, needs upscale)

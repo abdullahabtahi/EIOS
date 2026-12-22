@@ -5,6 +5,8 @@
 `eios-demo.fcpxml` / `.edl` rebuild the 10 segments in DaVinci Resolve (hard cuts; see export_timeline.py for what the mp4 adds).
 
 ## Build order
+The videos, narration, music and card art are too large for the repository and are not in a clone; the scripts need them in place. Set `GUIDE_FONTS` to a folder with Schibsted Grotesk as `Schibsted.ttf` and JetBrains Mono as `JBMono.ttf`.
+
 1. `compose_opening.py <work> ../slide-06/slide-06.mp4 <silent.mp4>` renders the opening picture; its audio (voice + music) is in opening/assets (mixed with ffmpeg, voices at 0.6, 7.6, 13.4, 24.4 s).
 2. `build_clips.py` makes clips/clipN.mp4 from sources/ (trim, drop duplicate lines, time-lapse the waits, lay the narration down).
 3. `compose_cards.py cards/assets <dir>` renders the three chapter cards and the closing with their audio.

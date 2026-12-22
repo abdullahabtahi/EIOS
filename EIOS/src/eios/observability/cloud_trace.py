@@ -1,6 +1,6 @@
 """Cloud Trace export for the spans ADK already emits, with prompt and answer text kept off them.
 
-ADK wraps every turn in `invoke_agent`, `call_llm` and `execute_tool` spans. Without a tracer provider they go
+ADK wraps every turn in `invoke_agent`, `generate_content` and `execute_tool` spans. Without a tracer provider they go
 nowhere, so a slow turn could only be explained from our own timing fields. `configure_cloud_trace` installs ADK's own
 Google Cloud exporter (not a hand-written one) when `EIOS_TRACE_EXPORT=cloud_trace`, and stamps each span with the
 request's correlation id so a trace and its log lines can be joined.

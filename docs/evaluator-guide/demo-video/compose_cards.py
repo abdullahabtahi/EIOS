@@ -6,6 +6,7 @@ The layout is written in 1280x720 units and scaled by K; the cards carry no fade
 Usage: python3 compose_cards.py <work_dir> <out_dir> [card1|card2|card3|closing ...]
 work_dir holds trip.mp4 doc.mp4 lev.mp4 chn.mp4, V1-V3.mp3, E1.mp3, E2.mp3, endmusic.mp3.
 """
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -16,7 +17,7 @@ from PIL import Image, ImageDraw, ImageFont
 K = 1.5
 W, H, FPS = int(1280 * K), int(720 * K), 25
 S = lambda v: int(round(v * K))
-FONTS = Path("/private/tmp/claude-501/-Users-abdullahabtahi-Real-Time-Enterprise-Intelligence-Agent/43fd2efc-f165-4de7-bbe9-f8cae2f63279/scratchpad/fonts")
+FONTS = Path(os.environ["GUIDE_FONTS"])  # folder with Schibsted.ttf and JBMono.ttf
 ORBIT = Path(__file__).resolve().parents[3] / "EIOS/web-prototype/public/landing/orbit"
 GROUND, INK, SIG = (14, 17, 22), (236, 235, 230), (157, 183, 207)
 work, outdir = Path(sys.argv[1]), Path(sys.argv[2])

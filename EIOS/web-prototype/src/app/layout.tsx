@@ -16,7 +16,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "FEIOS | Financial Enterprise Intelligence Operating System",
+  title: "EIOS | Enterprise Intelligence Operating System",
   description:
     "Industrial-grade operational intelligence, ISO GQL property graphs, DoWhy causal AI, and governed Two-Phase Commit write-backs for regulated trading desks and partner networks.",
 };

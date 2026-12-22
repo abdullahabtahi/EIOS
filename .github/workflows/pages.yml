@@ -9,13 +9,19 @@ on:
     paths:
       - EIOS/web-prototype/**
       - .github/workflows/pages.yml
+  # Builds without deploying, so a broken export shows up before the merge.
+  pull_request:
+    branches: [main]
+    paths:
+      - EIOS/web-prototype/**
+      - .github/workflows/pages.yml
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: pages
+  group: pages-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:

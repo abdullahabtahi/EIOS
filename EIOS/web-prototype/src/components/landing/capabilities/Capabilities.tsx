@@ -80,7 +80,7 @@ export function Capabilities() {
           Four capabilities, each one you can push on.
         </h2>
         <p className="fde-note">
-          Every figure below is drawn from the running engines or from recorded live turns. Try to break them.
+          Every figure below was sampled from the engines or from recorded live turns. Try to break them.
         </p>
       </div>
 

@@ -24,7 +24,7 @@ updates:
       python:
         patterns: ["*"]
     # google-adk 2.14.1 caps opentelemetry-api/sdk at 1.45.2, and fastapi is held below 0.142.2 in
-    # pyproject.toml. Remove these entries when pyproject.toml drops the matching bounds.
+    # pyproject.toml (0.142.2 needs opentelemetry 1.44 or newer, now met; the newer fastapi is untested). Remove these entries when pyproject.toml drops the matching bounds.
     ignore:
       - dependency-name: "fastapi"
         versions: [">=0.142.0"]

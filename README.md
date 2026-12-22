@@ -289,7 +289,7 @@ Agents are judged through an agent port against golden cases, never by the agent
 
 ## Engineering practice
 
-- **Gates as data.** 15+ CI gates are rows in [`config/gates.yaml`](EIOS/config/gates.yaml), shared by `make check` locally and by CI. They include lint, strict types, coverage, contract and red-line tests, eval smoke, vulnerability and secret scans, infra policy, ADR consistency, CodeQL and a [Postman/Newman API gate](EIOS/docs/postman/README.md).
+- **Gates as data.** 15+ CI gates are rows in [`config/gates.yaml`](EIOS/config/gates.yaml), shared by `make check` locally and by CI. They include lint, contract and red-line tests, eval smoke, vulnerability and secret scans, infra policy, ADR consistency, CodeQL and a [Postman/Newman API gate](EIOS/docs/postman/README.md). Two gates are currently [quarantined](EIOS/config/quarantine.yaml), so CI skips them and records why: strict types (existing mypy errors) and coverage (92% measured against a target of 80%, but a few known test failures stop the run).
 - **Every claim carries a provenance tag.** `[BRIEF]`, `[ASSUMPTION]`, `[TARGET]`, `[MEASURED]`. A `label_check` gate fails the build on an untagged number in the docs.
 - **Decisions are recorded.** Architecture decision records and numbered specs ([`specs/`](specs)) explain why, including what was superseded.
 - **Security by construction.** KMS signing with ECDSA P-256, Secret Manager, tokenised PII, least-privilege deploy identities, Terraform for Cloud Run, KMS, BigQuery and Firestore.
