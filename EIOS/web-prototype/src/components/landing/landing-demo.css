@@ -1,0 +1,32 @@
+/* Recorded walkthrough, directly under the hero */
+.fde-demo {
+  padding: clamp(48px, 5vw, 72px) var(--pad) clamp(72px, 9vw, 140px);
+  border-top: 1px solid var(--rule);
+  scroll-margin-top: var(--nav-h);
+}
+.fde-demo-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px 40px;
+  margin-bottom: 36px;
+}
+.fde-demo-figure {
+  margin: 0;
+  /* Heading and whole player fit under the nav when a link jumps here. */
+  max-width: min(100%, calc((100svh - var(--nav-h) - 240px) * 16 / 9));
+  min-width: min(100%, 560px);
+  margin-inline: auto;
+}
+.fde-demo-figure video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--rule);
+  background: var(--ground);
+}
+.fde-demo-figure .fde-viz-cap {
+  margin-top: 10px;
+}

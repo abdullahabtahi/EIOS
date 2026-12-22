@@ -1,7 +1,11 @@
 import type { NextConfig } from "next";
 
+/** The GitHub Pages build (.github/workflows/pages.yml): a static export of the landing page alone, served under /EIOS. */
+const pagesBuild = process.env.EIOS_PAGES_BUILD === '1';
+
 const nextConfig: NextConfig = {
-  output: 'standalone',
+  output: pagesBuild ? 'export' : 'standalone',
+  basePath: process.env.NEXT_PUBLIC_BASE_PATH || undefined,
   typescript: {
     ignoreBuildErrors: true,
   },
@@ -19,7 +23,8 @@ const nextConfig: NextConfig = {
     'localhost:3012',
     '*.testsprite.net',
   ],
-  async headers() {
+  // A static export has no server to set headers.
+  headers: pagesBuild ? undefined : async () => {
     return [
       {
         // Landing rasters sit in public/, which Next serves with max-age=0. The page asks for them with a

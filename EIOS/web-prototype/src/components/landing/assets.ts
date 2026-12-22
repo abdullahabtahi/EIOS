@@ -4,7 +4,12 @@
  */
 export const LANDING_ASSET_VERSION = "1";
 
-export const landingAsset = (path: string): string => `/landing/${path}?v=${LANDING_ASSET_VERSION}`;
+export const REPO_URL = "https://github.com/abdullahabtahi/EIOS";
+
+/** Set for the GitHub Pages build, which serves the site under /EIOS. Next prefixes its own URLs, not these. */
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+export const landingAsset = (path: string): string => `${BASE_PATH}/landing/${path}?v=${LANDING_ASSET_VERSION}`;
 
 /** `1200w, 1800w, 2400w` style srcset for a raster that ships `-1200`, `-1800` and full-size files. */
 export const landingSrcSet = (stem: string, widths: readonly number[], fullWidth: number): string =>

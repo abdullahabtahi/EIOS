@@ -311,7 +311,7 @@
   }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1200px) {
   .fde-hero {
     grid-template-columns: minmax(0, 1fr);
     min-height: 0;
@@ -348,6 +348,9 @@
   .fde-band-body {
     padding: 8px 0 8px 14px;
   }
+}
+
+@media (max-width: 900px) {
   .fde-situation,
   .fde-note-list li,
   .fde-system-static {
