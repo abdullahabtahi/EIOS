@@ -23,16 +23,15 @@ updates:
     groups:
       python:
         patterns: ["*"]
-    # google-adk 2.11.0 caps opentelemetry-api/sdk at 1.42.1, and fastapi 0.142.0 added native
-    # OpenTelemetry and so requires opentelemetry >= 1.44. Until ADK relaxes its cap, these three
-    # stay behind latest. Remove these entries when pyproject.toml drops the matching bounds.
+    # google-adk 2.14.1 caps opentelemetry-api/sdk at 1.45.2, and fastapi is held below 0.142.2 in
+    # pyproject.toml. Remove these entries when pyproject.toml drops the matching bounds.
     ignore:
       - dependency-name: "fastapi"
         versions: [">=0.142.0"]
       - dependency-name: "opentelemetry-api"
-        versions: [">1.42.1"]
+        versions: [">1.45.2"]
       - dependency-name: "opentelemetry-sdk"
-        versions: [">1.42.1"]
+        versions: [">1.45.2"]
 
   - package-ecosystem: npm
     directory: /EIOS/web-prototype
