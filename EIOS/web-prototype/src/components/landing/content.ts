@@ -80,7 +80,7 @@ export interface Engagement {
 }
 
 export const ENGAGEMENT: readonly Engagement[] = [
-  { label: "Client", value: "A regulated financial institution" },
+  { label: "Context", value: "Hackathon brief, financial services" },
   { label: "Scope", value: "AML triage, partner retention, executive briefing, compliance, data operations" },
   { label: "Mode", value: "Forward-deployed engineering, proof of concept to a production-shaped deployment" },
   { label: "Data", value: "Synthetic client activity with a planted answer key, enriched with real public reference data and five regulatory documents" },
