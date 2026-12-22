@@ -1,5 +1,7 @@
 import { render, screen, within } from "@testing-library/react";
+import { existsSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
+import { metadata } from "@/app/page";
 import { FIELD_NOTES, LAYERS, RED_LINES, RESULTS } from "@/components/landing/content";
 import { Demo } from "@/components/landing/Demo";
 import { FieldNotes } from "@/components/landing/FieldNotes";
@@ -38,6 +40,18 @@ describe("landing sections", () => {
     for (const h of hrefs.filter((h) => h.startsWith("#"))) {
       expect(container.querySelector(h), h).not.toBeNull();
     }
+  });
+
+  it("gives link previews an absolute image URL that points at a shipped file", () => {
+    const [image] = metadata.openGraph?.images as { url: string }[];
+    expect(image.url).toMatch(/^https:\/\/abdullahabtahi\.github\.io\/EIOS\/landing\//);
+    expect(existsSync(`public/landing/${image.url.split("/landing/")[1]}`)).toBe(true);
+  });
+
+  it("says the engagement was a hackathon brief, not a paying client", () => {
+    render(<LandingPage />);
+    expect(screen.getByText("Hackathon brief, financial services")).toBeInTheDocument();
+    expect(screen.queryByText("Client")).not.toBeInTheDocument();
   });
 
   it("plays the demo with captions and loads nothing until asked", () => {

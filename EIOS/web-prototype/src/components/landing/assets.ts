@@ -6,6 +6,9 @@ export const LANDING_ASSET_VERSION = "1";
 
 export const REPO_URL = "https://github.com/abdullahabtahi/EIOS";
 
+/** The public page. Link previews need absolute URLs, whatever host or base path the build runs under. */
+export const SITE_URL = "https://abdullahabtahi.github.io/EIOS/";
+
 /** Set for the GitHub Pages build, which serves the site under /EIOS. Next prefixes its own URLs, not these. */
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 

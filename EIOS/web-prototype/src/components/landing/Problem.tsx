@@ -50,9 +50,10 @@ export function Problem() {
             Every answer had to survive an auditor. Most tools could not produce one.
           </h2>
           <p>
-            The brief came from a regulated financial institution: investigators clearing alerts, partner managers watching
-            churn, compliance reviewers, data operations and executives, each on a separate tool. The engagement started with
-            the people who would be accountable for an answer, and worked back to the system that could give one.
+            The brief came from a hackathon and described a regulated financial institution: investigators clearing alerts,
+            partner managers watching churn, compliance reviewers, data operations and executives, each on a separate tool.
+            The work started with the people who would be accountable for an answer, and went back to the system that could
+            give one.
           </p>
         </div>
         <dl className="fde-engagement">
