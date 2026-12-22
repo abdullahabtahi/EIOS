@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>EIOS evaluator guide, 07 of 07</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&family=Schibsted+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<style>
+
+.slide {
+  --ground:#0e1116; --ink:#ecebe6; --ink-2:rgb(236 235 230 / .68); --ink-3:rgb(236 235 230 / .34);
+  --rule:rgb(236 235 230 / .16); --sig:#9db7cf; --warn:#d6a15f;
+  --sans:"Schibsted Grotesk","Inter","Helvetica Neue",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  width:1920px; height:1080px; position:relative; overflow:hidden; background:var(--ground); color:var(--ink);
+  font-family:var(--sans); -webkit-font-smoothing:antialiased;
+}
+body { margin:0; background:#000; }
+.mono { font-family:var(--mono); }
+.kicker { position:absolute; left:96px; top:64px; display:flex; align-items:center; gap:20px; }
+.pill { border:1px solid var(--ink-2); border-radius:999px; padding:8px 22px; color:var(--ink); font-size:22px; }
+.kicker .ln { width:48px; height:1px; background:var(--ink-3); }
+.kicker .mono { font-size:22px; letter-spacing:.12em; color:var(--ink-2); }
+h1 { position:absolute; left:96px; top:150px; margin:0; width:800px; white-space:nowrap; font-weight:400; font-size:88px; line-height:1.02; letter-spacing:-.03em; }
+.rail { position:absolute; left:96px; right:96px; top:900px; margin:0; padding:24px 0 0; list-style:none; display:grid; grid-template-columns:repeat(6,1fr); gap:24px; border-top:1px solid var(--rule); }
+.rail li { display:grid; gap:6px; position:relative; }
+.rail li::before { content:""; position:absolute; left:0; top:-25px; width:1px; height:12px; background:var(--ink-3); }
+.rail li.on::before { top:-25px; height:12px; width:2px; background:var(--sig); }
+.rail b { font-weight:400; font-size:26px; color:var(--ink-2); }
+.rail .n { font-size:22px; letter-spacing:.12em; color:var(--sig); }
+.rail li.on b { color:var(--ink); font-weight:500; }
+
+.gloss { position:absolute; left:96px; top:262px; width:1000px; margin:0; font-size:28px; line-height:1.3; color:var(--ink-2); }
+.try { position:absolute; left:96px; top:336px; width:980px; margin:0; padding:0; list-style:none; border-top:1px solid var(--rule); }
+.try li { padding:16px 0 18px; border-bottom:1px solid var(--rule); }
+.try .lab { display:block; font-size:21px; letter-spacing:.14em; color:var(--sig); margin-bottom:8px; }
+.try p { margin:0 0 8px; font-size:30px; line-height:1.25; letter-spacing:-.01em; color:var(--ink); }
+.try .see { font-size:24px; color:var(--ink-2); }
+.try .see i { font-style:normal; font-size:19px; letter-spacing:.14em; color:var(--ink-3); margin-right:10px; }
+.try .see b { font-weight:400; color:var(--ink-2); }
+.try .see b.warn { color:var(--warn); }
+.bonus { position:absolute; left:1160px; top:792px; width:664px; margin:0; font-size:24px; line-height:1.35; color:var(--ink-2); }
+.bonus i { font-style:normal; font-size:19px; letter-spacing:.14em; color:var(--ink-3); margin-right:12px; }
+.claims { position:absolute; left:1160px; right:96px; top:150px; bottom:330px; margin:0; padding:0; list-style:none; display:grid; grid-template-rows:1fr 1fr 1.5fr; border-top:1px solid var(--rule); }
+.claims li { border-bottom:1px solid var(--rule); display:flex; flex-direction:column; justify-content:center; gap:16px; }
+.claims li:last-child { border-bottom:0; }
+.claims b { font-weight:400; font-size:76px; line-height:1.04; letter-spacing:-.03em; color:var(--ink); }
+.claims li:last-child b { color:var(--sig); }
+.claims span { font-size:20px; letter-spacing:.12em; color:var(--ink-3); }
+</style></head>
+<body><main class="slide">
+<div class="kicker"><span class="pill">Field assignment</span><span class="ln"></span><span class="mono">07 / 07</span></div>
+<h1>Your turn.</h1>
+<p class="gloss">Ask your own, about account CR84920 or the Nigeria exit. Try to catch it out.</p>
+<ul class="try"><li><span class="lab mono">ON THE MAP · PRESS ASK</span><p>Draw a table of the ten accounts that logged in through this shared exit, with the country each one registered in.</p><span class="see"><i class="mono">YOU SHOULD SEE</i> <b class="">A table drawn from the data, with its sources.</b></span></li><li><span class="lab mono">AT THE CASE DESK · CHAT</span><p>Could this just be a shared VPN, and not a criminal network? Compare the device, the payment and the timing.</p><span class="see"><i class="mono">YOU SHOULD SEE</i> <b class="">An answer that weighs the device, the payment and the timing.</b></span></li><li><span class="lab mono">ANYWHERE · YOUR OWN</span><p>Ask it something the data cannot answer.</p><span class="see"><i class="mono">YOU SHOULD SEE</i> <b class="warn">A refusal that says why, not a guess.</b></span></li></ul>
+<p class="bonus"><i class="mono">BONUS</i>Finish the freeze: sign in as Approver 1, then Approver 2, and press Authorize each time.</p>
+<ul class="claims"><li><b>AI proposes.</b><span class="mono">THE MAP, THE CASE DESK, THE REPORT · 02 TO 05</span></li><li><b>Two people decide.</b><span class="mono">A HOLD NEEDS A SECOND, DIFFERENT PERSON · 06</span></li><li><b>The record can’t be quietly changed.</b><span class="mono">EVERY REQUEST CHAINED, AND CHECKABLE · 06</span></li></ul>
+<ol class="rail"><li class=""><span class="n mono">02</span><b>Ask the map</b></li><li class=""><span class="n mono">03</span><b>Test its honesty</b></li><li class=""><span class="n mono">04</span><b>Open the case</b></li><li class=""><span class="n mono">05</span><b>Write the report</b></li><li class=""><span class="n mono">06</span><b>Freeze it</b></li><li class="on"><span class="n mono">07</span><b>Your turn</b></li></ol>
+</main></body></html>

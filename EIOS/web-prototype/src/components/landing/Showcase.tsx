@@ -1,9 +1,7 @@
 "use client";
 
-import Link from "next/link";
 import React, { useState } from "react";
 import { landingAsset, landingSrcSet } from "./assets";
-import { APP_HOME_HREF } from "@/components/cockpit/shell/app-nav-items";
 
 interface Callout {
   readonly x: number;
@@ -132,9 +130,9 @@ export function Showcase() {
             </li>
           ))}
           <li className="fde-show-cta">
-            <Link href={APP_HOME_HREF} className="fde-findings-link">
-              Open the workstation <span aria-hidden="true">→</span>
-            </Link>
+            <a href="#demo" className="fde-findings-link">
+              Watch it in use <span aria-hidden="true">↑</span>
+            </a>
           </li>
         </ol>
       </div>

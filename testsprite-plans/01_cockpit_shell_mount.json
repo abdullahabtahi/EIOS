@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/TestSprite/testsprite-cli/v0.14.0/schemas/plan.schema.json",
+  "projectId": "b2c56ec2-424f-4ed5-a975-1183c5c57fb8",
+  "type": "frontend",
+  "name": "FEIOS Cockpit — Tripartite Shell & Role Switcher",
+  "description": "Verifies that the tripartite Common Operational Picture (COP) mounts cleanly, header controls render, and operator roles switch deterministically.",
+  "priority": "p1",
+  "planSteps": [
+    {
+      "type": "action",
+      "description": "Navigate to /cockpit"
+    },
+    {
+      "type": "assertion",
+      "description": "Verify that the tripartite grid container ([data-cockpit-shell]) is visible"
+    },
+    {
+      "type": "action",
+      "description": "Click the tab element with data-testid='tab-aml_investigator'"
+    },
+    {
+      "type": "assertion",
+      "description": "Verify that the AML Investigator tab has aria-selected='true'"
+    }
+  ]
+}

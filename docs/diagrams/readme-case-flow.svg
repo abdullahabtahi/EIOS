@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="975" viewBox="0 0 1760 975" font-family="'Avenir Next','Helvetica Neue',Helvetica,Arial,sans-serif"><rect width="1760" height="975" fill="#f7f7f5"/>
+<rect x="32" y="19" width="54" height="33" fill="#f7f7f5" stroke="#8a8d93" stroke-width="1.5" rx="16.5"/>
+<text x="59" y="43" font-size="21" font-weight="600" fill="#1b1d21" text-anchor="middle">1</text>
+<text x="98" y="44" font-size="27" font-weight="600" fill="#1b1d21" text-anchor="start">An alert fires</text>
+<text x="98" y="74" font-size="21" font-weight="500" fill="#464a51" text-anchor="start">what starts it</text>
+<rect x="376" y="19" width="54" height="33" fill="#f7f7f5" stroke="#8a8d93" stroke-width="1.5" rx="16.5"/>
+<text x="403" y="43" font-size="21" font-weight="600" fill="#1b1d21" text-anchor="middle">2</text>
+<text x="442" y="44" font-size="27" font-weight="600" fill="#1b1d21" text-anchor="start">EIOS builds the case</text>
+<text x="442" y="74" font-size="21" font-weight="500" fill="#464a51" text-anchor="start">how EIOS helps</text>
+<rect x="720" y="19" width="54" height="33" fill="#f7f7f5" stroke="#8a8d93" stroke-width="1.5" rx="16.5"/>
+<text x="747" y="43" font-size="21" font-weight="600" fill="#1b1d21" text-anchor="middle">3</text>
+<text x="786" y="44" font-size="27" font-weight="600" fill="#1b1d21" text-anchor="start">A person decides</text>
+<text x="786" y="74" font-size="21" font-weight="500" fill="#464a51" text-anchor="start">what the human does</text>
+<rect x="1064" y="19" width="54" height="33" fill="#f7f7f5" stroke="#8a8d93" stroke-width="1.5" rx="16.5"/>
+<text x="1091" y="43" font-size="21" font-weight="600" fill="#1b1d21" text-anchor="middle">4</text>
+<text x="1130" y="44" font-size="27" font-weight="600" fill="#1b1d21" text-anchor="start">Two people agree</text>
+<text x="1130" y="74" font-size="21" font-weight="500" fill="#464a51" text-anchor="start">who else must approve</text>
+<rect x="1408" y="19" width="54" height="33" fill="#f7f7f5" stroke="#8a8d93" stroke-width="1.5" rx="16.5"/>
+<text x="1435" y="43" font-size="21" font-weight="600" fill="#1b1d21" text-anchor="middle">5</text>
+<text x="1474" y="44" font-size="27" font-weight="600" fill="#1b1d21" text-anchor="start">The proof is sealed</text>
+<text x="1474" y="74" font-size="21" font-weight="500" fill="#464a51" text-anchor="start">what is left behind</text>
+<path d="M32 96H1724" stroke="#8a8d93" stroke-width="2"/><path d="M1724 96l-14 -7v14z" fill="#8a8d93"/>
+<rect x="20" y="116" width="1716" height="210" fill="#ececec" stroke="#cfd0d2" stroke-width="1.5"/>
+<rect x="20" y="348" width="1716" height="342" fill="#dfe7f6" stroke="#8aa6dd" stroke-width="1.5"/>
+<rect x="20" y="712" width="1716" height="210" fill="#ececec" stroke="#cfd0d2" stroke-width="1.5"/>
+<text x="32" y="148" font-size="22" font-weight="600" fill="#1b1d21" text-anchor="start" letter-spacing="0.4">THE INVESTIGATOR</text>
+<text x="282" y="148" font-size="20" font-weight="500" fill="#464a51" text-anchor="start">AML analyst. Reviews, edits, proposes.</text>
+<text x="32" y="380" font-size="22" font-weight="600" fill="#1b1d21" text-anchor="start" letter-spacing="0.4">EIOS</text>
+<text x="1408" y="380" font-size="20" font-weight="500" fill="#464a51" text-anchor="start">Google services in blue.</text>
+<rect x="32" y="162" width="316" height="150" fill="#ffffff" stroke="#8a8d93" stroke-width="1.4"/>
+<text x="48" y="196" font-size="20" font-weight="600" fill="#464a51" text-anchor="start" letter-spacing="0.5">INVESTIGATOR</text>
+<text x="48" y="226" font-size="25" font-weight="600" fill="#1b1d21" text-anchor="start">Opens the top alert</text>
+<text x="48" y="256" font-size="21" font-weight="400" fill="#464a51" text-anchor="start">Case CR84920 is first</text>
+<text x="48" y="281" font-size="21" font-weight="400" fill="#464a51" text-anchor="start">in the queue.</text>
+<rect x="376" y="162" width="316" height="150" fill="#ffffff" stroke="#8a8d93" stroke-width="1.4"/>
+<text x="392" y="196" font-size="20" font-weight="600" fill="#464a51" text-anchor="start" letter-spacing="0.5">INVESTIGATOR</text>
+<text x="392" y="226" font-size="25" font-weight="600" fill="#1b1d21" text-anchor="start">Reads one clear screen</text>
+<text x="392" y="256" font-size="21" font-weight="400" fill="#464a51" text-anchor="start">Not five systems. Every</text>
+<text x="392" y="281" font-size="21" font-weight="400" fill="#464a51" text-anchor="start">number shows its source.</text>
+<rect x="720" y="162" width="316" height="150" fill="#ffffff" stroke="#c98a12" stroke-width="3"/>
+<text x="736" y="196" font-size="20" font-weight="600" fill="#8a5f08" text-anchor="start" letter-spacing="0.5">INVESTIGATOR</text>
+<text x="736" y="226" font-size="25" font-weight="600" fill="#1b1d21" text-anchor="start">Reviews, edits, decides</text>
+<text x="736" y="256" font-size="21" font-weight="400" fill="#464a51" text-anchor="start">Edits the report and asks</text>
+<text x="736" y="281" font-size="21" font-weight="400" fill="#464a51" text-anchor="start">to hold the withdrawals.</text>
+<rect x="830.8" y="142" width="195.20000000000002" height="32" fill="#9a6200" rx="16"/>
+<text x="928.4" y="164" font-size="19" font-weight="600" fill="#ffffff" text-anchor="middle">HUMAN DECISION</text>
+<rect x="1064" y="162" width="316" height="150" fill="#ffffff" stroke="#c0392b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="1080" y="196" font-size="20" font-weight="600" fill="#c0392b" text-anchor="start" letter-spacing="0.5">INVESTIGATOR</text>
+<text x="1080" y="226" font-size="25" font-weight="600" fill="#1b1d21" text-anchor="start">Can’t approve own hold</text>
+<text x="1080" y="256" font-size="21" font-weight="400" fill="#464a51" text-anchor="start">Two people are required:</text>
+<text x="1080" y="281" font-size="21" font-weight="400" fill="#464a51" text-anchor="start">the proposer can’t approve.</text>
+<rect x="1139.4" y="142" width="230.60000000000002" height="32" fill="#c0392b" rx="16"/>
+<text x="1254.7" y="164" font-size="19" font-weight="600" fill="#ffffff" text-anchor="middle">BLOCKED BY DESIGN</text>
+<rect x="1064" y="758" width="316" height="150" fill="#ffffff" stroke="#c98a12" stroke-width="3"/>
+<text x="1080" y="792" font-size="20" font-weight="600" fill="#8a5f08" text-anchor="start" letter-spacing="0.5">SECOND OFFICER</text>
+<text x="1080" y="822" font-size="25" font-weight="600" fill="#1b1d21" text-anchor="start">Approves the hold</text>
+<text x="1080" y="852" font-size="21" font-weight="400" fill="#464a51" text-anchor="start">Reviews the evidence. It</text>
+<text x="1080" y="877" font-size="21" font-weight="400" fill="#464a51" text-anchor="start">expires if nobody acts.</text>
+<rect x="1174.8" y="738" width="195.20000000000002" height="32" fill="#9a6200" rx="16"/>
+<text x="1272.4" y="760" font-size="19" font-weight="600" fill="#ffffff" text-anchor="middle">HUMAN DECISION</text>
+<rect x="1408" y="758" width="316" height="150" fill="#ffffff" stroke="#8a8d93" stroke-width="1.4"/>
+<text x="1424" y="792" font-size="20" font-weight="600" fill="#464a51" text-anchor="start" letter-spacing="0.5">COMPLIANCE HEAD</text>
+<text x="1424" y="822" font-size="25" font-weight="600" fill="#1b1d21" text-anchor="start">Checks and signs off</text>
+<text x="1424" y="852" font-size="21" font-weight="400" fill="#464a51" text-anchor="start">Verifies the record is intact</text>
+<text x="1424" y="877" font-size="21" font-weight="400" fill="#464a51" text-anchor="start">and signs off the report.</text>
+<text x="36" y="774" font-size="36" font-weight="600" fill="#464a51" text-anchor="start">The AI proposes.</text>
+<text x="36" y="824" font-size="36" font-weight="600" fill="#8a5f08" text-anchor="start">People decide.</text>
+<text x="36" y="874" font-size="36" font-weight="600" fill="#1b1d21" text-anchor="start">The record remembers.</text>
+<rect x="32" y="394" width="316" height="284" fill="#f7f7f5" stroke="#8aa6dd" stroke-width="1.5"/>
+<rect x="376" y="394" width="316" height="284" fill="#f7f7f5" stroke="#8aa6dd" stroke-width="1.5"/>
+<rect x="720" y="394" width="316" height="284" fill="#f7f7f5" stroke="#8aa6dd" stroke-width="1.5"/>
+<rect x="1064" y="394" width="316" height="284" fill="#f7f7f5" stroke="#8aa6dd" stroke-width="1.5"/>
+<rect x="1408" y="394" width="316" height="284" fill="#f7f7f5" stroke="#8aa6dd" stroke-width="1.5"/>
+<rect x="44" y="434" width="292" height="118" fill="#ffffff" stroke="#1b1d21" stroke-width="2.5"/>
+<text x="58" y="472" font-size="22" font-weight="600" fill="#1b1d21" text-anchor="start">$8,000 deposited</text>
+<text x="58" y="499" font-size="22" font-weight="600" fill="#1b1d21" text-anchor="start">vs $500 declared (16×),</text>
+<text x="58" y="526" font-size="22" font-weight="600" fill="#1b1d21" text-anchor="start">then 96% withdrawn</text>
+<rect x="213.39999999999998" y="414" width="112.60000000000001" height="32" fill="#464a51" rx="16"/>
+<text x="269.7" y="436" font-size="19" font-weight="600" fill="#ffffff" text-anchor="middle">TRIGGER</text>
+<rect x="44" y="588" width="292" height="80" fill="#dedfe0" stroke="#c0c1c4" stroke-width="1.2"/>
+<text x="58" y="622" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">Every transaction</text>
+<text x="58" y="649" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">checked on arrival</text>
+<rect x="213.39999999999998" y="568" width="112.60000000000001" height="32" fill="#1a56c4" rx="16"/>
+<text x="269.7" y="590" font-size="21" font-weight="600" fill="#ffffff" text-anchor="middle">Pub/Sub</text>
+<rect x="388" y="434" width="292" height="107" fill="#dedfe0" stroke="#c0c1c4" stroke-width="1.2"/>
+<text x="402" y="468" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">Spots a ring: 23</text>
+<text x="402" y="495" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">accounts share a device</text>
+<text x="402" y="522" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">and payment method</text>
+<rect x="474.79999999999995" y="414" width="195.20000000000002" height="32" fill="#1a56c4" rx="16"/>
+<text x="572.4" y="436" font-size="21" font-weight="600" fill="#ffffff" text-anchor="middle">BigQuery Graph</text>
+<rect x="388" y="577" width="292" height="80" fill="#dedfe0" stroke="#c0c1c4" stroke-width="1.2"/>
+<text x="402" y="611" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">Quotes the exact rule</text>
+<text x="402" y="638" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">that applies</text>
+<rect x="498.4" y="557" width="171.60000000000002" height="32" fill="#1a56c4" rx="16"/>
+<text x="584.2" y="579" font-size="21" font-weight="600" fill="#ffffff" text-anchor="middle">Agent Search</text>
+<rect x="732" y="434" width="292" height="80" fill="#dedfe0" stroke="#c0c1c4" stroke-width="1.2"/>
+<text x="746" y="468" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">Drafts the case summary</text>
+<text x="746" y="495" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">and the report (SAR)</text>
+<rect x="877.8" y="414" width="136.2" height="32" fill="#1a56c4" rx="16"/>
+<text x="945.9" y="436" font-size="21" font-weight="600" fill="#ffffff" text-anchor="middle">Vertex AI</text>
+<rect x="732" y="550" width="292" height="80" fill="#dedfe0" stroke="#c0c1c4" stroke-width="1.2"/>
+<text x="746" y="584" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">No number without proof:</text>
+<text x="746" y="611" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">unverified drafts refused</text>
+<rect x="1076" y="434" width="292" height="107" fill="#dedfe0" stroke="#c0c1c4" stroke-width="1.2"/>
+<text x="1090" y="468" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">The proposal becomes a</text>
+<text x="1090" y="495" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">signed request that</text>
+<text x="1090" y="522" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">expires in 15 minutes</text>
+<rect x="1221.8" y="414" width="136.2" height="32" fill="#1a56c4" rx="16"/>
+<text x="1289.9" y="436" font-size="21" font-weight="600" fill="#ffffff" text-anchor="middle">Cloud KMS</text>
+<rect x="1076" y="577" width="292" height="80" fill="#dedfe0" stroke="#c0c1c4" stroke-width="1.2"/>
+<text x="1090" y="611" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">The AI can only propose.</text>
+<text x="1090" y="638" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">It cannot approve or act.</text>
+<rect x="1420" y="434" width="292" height="80" fill="#dedfe0" stroke="#c0c1c4" stroke-width="1.2"/>
+<text x="1434" y="468" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">The hold is carried out</text>
+<text x="1434" y="495" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">once; a receipt is kept</text>
+<rect x="1565.8" y="414" width="136.2" height="32" fill="#1a56c4" rx="16"/>
+<text x="1633.9" y="436" font-size="21" font-weight="600" fill="#ffffff" text-anchor="middle">Firestore</text>
+<rect x="1420" y="550" width="292" height="107" fill="#dedfe0" stroke="#c0c1c4" stroke-width="1.2"/>
+<text x="1434" y="584" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">Each approval joins a</text>
+<text x="1434" y="611" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">record that can’t be</text>
+<text x="1434" y="638" font-size="22" font-weight="400" fill="#1b1d21" text-anchor="start">edited. Evidence sealed.</text>
+<path d="M92 394L92 327" stroke="#5d616a" stroke-width="3"/>
+<path d="M92 312l-10 18h20z" fill="#5d616a"/>
+<path d="M436 379L436 327" stroke="#5d616a" stroke-width="3"/>
+<path d="M436 312l-10 18h20z" fill="#5d616a"/>
+<path d="M436 394l-10 -18h20z" fill="#5d616a"/>
+<path d="M780 379L780 327" stroke="#5d616a" stroke-width="3"/>
+<path d="M780 312l-10 18h20z" fill="#5d616a"/>
+<path d="M780 394l-10 -18h20z" fill="#5d616a"/>
+<path d="M1124 394V312" stroke="#c0392b" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="1124" cy="353.0" r="19" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<path d="M1116 345.0l16 16M1132 345.0l-16 16" stroke="#c0392b" stroke-width="3"/>
+<text x="1156" y="360.0" font-size="20" font-weight="600" fill="#c0392b" text-anchor="start">four-eyes rule</text>
+<path d="M1124 693L1124 743" stroke="#c98a12" stroke-width="3"/>
+<path d="M1124 758l-10 -18h20z" fill="#c98a12"/>
+<path d="M1124 678l-10 18h20z" fill="#c98a12"/>
+<path d="M1468 678L1468 743" stroke="#5d616a" stroke-width="3"/>
+<path d="M1468 758l-10 -18h20z" fill="#5d616a"/>
+<path d="M349 536L360 536" stroke="#5d616a" stroke-width="3"/>
+<path d="M375 536l-18 -10v20z" fill="#5d616a"/>
+<path d="M693 536L704 536" stroke="#5d616a" stroke-width="3"/>
+<path d="M719 536l-18 -10v20z" fill="#5d616a"/>
+<path d="M1037 536L1048 536" stroke="#c98a12" stroke-width="3"/>
+<path d="M1063 536l-18 -10v20z" fill="#c98a12"/>
+<path d="M1381 536L1392 536" stroke="#5d616a" stroke-width="3"/>
+<path d="M1407 536l-18 -10v20z" fill="#5d616a"/>
+<text x="1736" y="952" font-size="20" font-weight="500" fill="#464a51" text-anchor="end">Case CR84920 is engine output on the seeded world. Ids and figures are synthetic.</text>
+</svg>

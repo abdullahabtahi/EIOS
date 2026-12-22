@@ -33,6 +33,9 @@ export function StackHero() {
           concept to a production-shaped deployment, with every figure traced and every action signed.
         </p>
         <div className="fde-hero-foot">
+          <a href="#demo" className="fde-scroll-cue">
+            Watch the demo <span aria-hidden="true">↓</span>
+          </a>
           <a href="#system" className="fde-scroll-cue">
             Read the case study <span aria-hidden="true">↓</span>
           </a>

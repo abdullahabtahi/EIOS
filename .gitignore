@@ -153,3 +153,14 @@ evals/reports/*
 
 # Regulatory corpus: PDFs are fetched locally per manifest.yaml and never committed (reuse terms unverified)
 EIOS/data/corpus/**/raw/
+
+# ------------------------------------------------------------------------------
+# Evaluator guide and demo video: large media and local editor timelines stay on disk
+# ------------------------------------------------------------------------------
+docs/evaluator-guide/**/*.mp4
+docs/evaluator-guide/**/*.mp3
+docs/evaluator-guide/**/*.webm
+docs/evaluator-guide/**/*.gif
+docs/evaluator-guide/demo-video/cards/assets/*.png
+docs/evaluator-guide/demo-video/*.edl
+docs/evaluator-guide/demo-video/*.fcpxml

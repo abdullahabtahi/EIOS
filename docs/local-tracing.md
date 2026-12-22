@@ -1,7 +1,7 @@
 # Local tracing (development only)
 
 Watch every copilot turn as a waterfall on this machine, with no cloud call. ADK already emits the spans
-(`invoke_agent`, `call_llm`, `generate_content`, `execute_tool`); `EIOS_TRACE_EXPORT=otlp` sends them to a collector
+(`invoke_workflow`, `invoke_agent`, `generate_content`, `execute_tool`); `EIOS_TRACE_EXPORT=otlp` sends them to a collector
 on `127.0.0.1`. Cloud Trace for deployed services is in `docs/cloud-trace.md`.
 
 ## Run it
@@ -15,10 +15,10 @@ on `127.0.0.1`. Cloud Trace for deployed services is in `docs/cloud-trace.md`.
 
 ## What you see
 
-One turn is a tree: `invocation` > `invoke_agent <workstation>` > `prefetch`, `drafter` (a `call_llm` and
+One turn is a tree: `invoke_workflow` > `invoke_agent <workstation>` > `prefetch`, `drafter` (a
 `generate_content` per model call, an `execute_tool <name>` between them), `assembler`. Each model span has the model id
-and token counts; each span has the request's `correlation_id`. With content on, `gcp.vertex.agent.llm_request` and
-`llm_response` hold the prompt and the draft, so a turn that failed closed shows the placeholder the model wrote.
+and token counts; each span has the request's `correlation_id`. With content on, `gen_ai.input.messages` and
+`gen_ai.output.messages` hold the prompt and the draft, so a turn that failed closed shows the placeholder the model wrote.
 
 ## Safety rules (enforced, tested in `tests/observability/test_local_otlp_trace.py`)
 

@@ -199,7 +199,8 @@ html:has(.fde) body {
 }
 
 .fde-diagram {
-  --sh: max(480px, calc(100svh - var(--nav-h) - 80px));
+  /* The last term is the widest stack that still leaves room for the legend beside it. */
+  --sh: min(max(480px, calc(100svh - var(--nav-h) - 80px)), calc(82vw - 308px));
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
   align-items: stretch;

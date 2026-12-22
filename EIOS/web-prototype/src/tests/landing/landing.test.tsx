@@ -1,12 +1,15 @@
 import { render, screen, within } from "@testing-library/react";
-import { describe, expect, it } from "vitest";
-import { Close } from "@/components/landing/Close";
+import { describe, expect, it, vi } from "vitest";
 import { FIELD_NOTES, LAYERS, RED_LINES, RESULTS } from "@/components/landing/content";
+import { Demo } from "@/components/landing/Demo";
 import { FieldNotes } from "@/components/landing/FieldNotes";
+import { LandingPage } from "@/components/landing/LandingPage";
 import { RedLines } from "@/components/landing/RedLines";
 import { ResultsLedger } from "@/components/landing/ResultsLedger";
-import { SiteNav } from "@/components/landing/SiteNav";
 import { StackHero } from "@/components/landing/StackHero";
+
+// next/font runs only inside the Next compiler.
+vi.mock("@/components/landing/fonts", () => ({ landingSans: { variable: "" } }));
 
 describe("landing content", () => {
   it("keeps the five layers in data order with at most four legend lines each", () => {
@@ -27,16 +30,22 @@ describe("landing content", () => {
 });
 
 describe("landing sections", () => {
-  it("opens the app on its first section (geospatial) from the nav and the close", () => {
-    render(
-      <>
-        <SiteNav />
-        <Close />
-      </>,
-    );
-    const links = screen.getAllByRole("link", { name: /open the workstation/i });
-    expect(links).toHaveLength(2);
-    for (const link of links) expect(link).toHaveAttribute("href", "/cockpit/geospatial");
+  it("sends visitors to the demo and the code, never to the retired deployment", () => {
+    const { container } = render(<LandingPage />);
+    const hrefs = [...container.querySelectorAll("a")].map((a) => a.getAttribute("href") ?? "");
+    expect(hrefs.filter((h) => /cockpit|login|run\.app/.test(h))).toEqual([]);
+    expect(hrefs.filter((h) => h === "https://github.com/abdullahabtahi/EIOS")).toHaveLength(2);
+    for (const h of hrefs.filter((h) => h.startsWith("#"))) {
+      expect(container.querySelector(h), h).not.toBeNull();
+    }
+  });
+
+  it("plays the demo with captions and loads nothing until asked", () => {
+    const { container } = render(<Demo />);
+    const video = container.querySelector("video");
+    expect(video).toHaveAttribute("preload", "none");
+    expect(video).toHaveAttribute("controls");
+    expect(container.querySelector("track[kind=captions]")).toHaveAttribute("src", expect.stringContaining(".vtt"));
   });
 
   it("renders the hero with one legend band per layer and an accessible diagram", () => {

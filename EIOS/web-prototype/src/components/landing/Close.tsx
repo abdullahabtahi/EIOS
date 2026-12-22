@@ -1,7 +1,5 @@
-import Link from "next/link";
 import React from "react";
-import { landingAsset } from "./assets";
-import { APP_HOME_HREF } from "@/components/cockpit/shell/app-nav-items";
+import { landingAsset, REPO_URL } from "./assets";
 
 export function Close() {
   return (
@@ -10,12 +8,15 @@ export function Close() {
         Every number traced. Every action signed.
       </h2>
       <div className="fde-close-actions" data-reveal>
-        <Link href={APP_HOME_HREF} className="fde-button">
-          Open the workstation <span aria-hidden="true">→</span>
-        </Link>
+        <a href={REPO_URL} className="fde-button">
+          View the code <span aria-hidden="true">→</span>
+        </a>
+        <a href="#demo" className="fde-findings-link">
+          Watch the demo <span aria-hidden="true">↑</span>
+        </a>
         <p className="fde-note">
-          Reviewer accounts are on the sign-in page. Client activity in the workstations is synthetic; the reference layers and
-          regulatory documents are real and public.
+          The live deployment ended with the hackathon; the repository runs locally. Client activity in the workstations is
+          synthetic; the reference layers and regulatory documents are real and public.
         </p>
       </div>
       <footer className="fde-footer">

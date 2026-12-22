@@ -49,7 +49,7 @@ export const NODES: readonly ArchNode[] = [
   { id: "api-web", group: "apis", label: "Next.js web", desc: "The only public surface. Same-origin proxies send its own ID token to the private API.", gcp: ["Cloud Run"], path: "web-prototype/src/app/api" },
   { id: "api-gw", group: "apis", label: "FastAPI gateway", desc: "Verifies Firebase tokens, rate-limits per operator and mounts every domain router.", gcp: ["Cloud Run", "Identity Platform"], path: "src/eios/api/app.py" },
   { id: "api-replay", group: "apis", label: "Evidence replay", desc: "Re-derives each figure of a sealed bundle through the port, as the caller, and compares.", gcp: [], path: "src/eios/evidence" },
-  { id: "api-trace", group: "apis", label: "Telemetry", desc: "OpenTelemetry spans per turn and per tool, exported to Cloud Trace (merged, not yet deployed). No prompt text is kept on spans or logs.", gcp: ["Cloud Trace"], path: "src/eios/observability/cloud_trace.py" },
+  { id: "api-trace", group: "apis", label: "Telemetry", desc: "OpenTelemetry spans per turn and per tool, exported to Cloud Trace (merged, not deployed). No prompt text is kept on spans or logs.", gcp: ["Cloud Trace"], path: "src/eios/observability/cloud_trace.py" },
 
   { id: "on-metrics", group: "ontology", label: "Metric registry", desc: "One versioned definition per metric (ADR-003).", gcp: [], path: "src/eios/ontology/metrics" },
   { id: "on-graph", group: "ontology", label: "Entity graph", desc: "Accounts, devices, payment methods and gateways, with public hubs past degree 100 collapsed (RL-4).", gcp: ["BigQuery Graph"], path: "src/eios/ontology/graph" },

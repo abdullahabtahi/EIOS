@@ -94,4 +94,4 @@ Database access: never expose generic `execute_sql` to the model; only named par
 | A-2 | Governed read store behind Toolbox: BigQuery or DuckDB with a small MCP server | BigQuery (same as D-2 in `data-strategy.md`) | Open |
 | A-3 | Keep OMCP as the single policy and markings façade, or collapse it into Toolbox plus ADK tools | Keep the façade, implemented on the official MCP SDK; open to your call | Open |
 | A-4 | Order: D0 and D1 of `data-strategy.md` first (context map, defects R1-R4), then A0-A3 in parallel with D2-D6 | Yes (revised: no longer wait for the full data slice) | Open |
-| A-5 | Pin `google-adk` to 2.11.0 and review monthly | Yes | Open |
+| A-5 | Pin `google-adk` to an exact version and review monthly | Yes | 2.14.1 since 2026-12-22 (was 2.11.0): the first line whose cap allows `opentelemetry-*` 1.45.2, which fixes CVE-2026-114603 and CVE-2026-126360 |

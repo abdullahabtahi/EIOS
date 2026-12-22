@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { APP_HOME_HREF } from "@/components/cockpit/shell/app-nav-items";
+import { REPO_URL } from "./assets";
 
 const LINKS = [
+  { href: "#demo", label: "Demo" },
   { href: "#system", label: "The system" },
   { href: "#capabilities", label: "Capabilities" },
   { href: "#geo", label: "Geospatial" },
@@ -23,9 +24,9 @@ export function SiteNav() {
           </a>
         ))}
       </nav>
-      <Link href={APP_HOME_HREF} className="fde-nav-cta">
-        Open the workstation <span aria-hidden="true">→</span>
-      </Link>
+      <a href={REPO_URL} className="fde-nav-cta">
+        View the code <span aria-hidden="true">→</span>
+      </a>
     </header>
   );
 }

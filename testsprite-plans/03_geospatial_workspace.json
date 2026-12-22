@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/TestSprite/testsprite-cli/v0.14.0/schemas/plan.schema.json",
+  "projectId": "b2c56ec2-424f-4ed5-a975-1183c5c57fb8",
+  "type": "frontend",
+  "name": "FEIOS Cockpit — Geospatial Intelligence Workspace",
+  "description": "Verifies that the geospatial workspace shell renders, map view controls are interactive, and the Geo Assistant input bar is mounted.",
+  "priority": "p1",
+  "planSteps": [
+    {
+      "type": "action",
+      "description": "Navigate to /cockpit/geospatial"
+    },
+    {
+      "type": "assertion",
+      "description": "Verify that the geospatial shell container and map canvas view are visible"
+    },
+    {
+      "type": "assertion",
+      "description": "Verify that the Geo Assistant input prompt is visible and ready for user questions"
+    }
+  ]
+}
