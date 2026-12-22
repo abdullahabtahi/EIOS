@@ -1,0 +1,62 @@
+{
+  "_header": {
+    "endpoint": "GET /api/cockpit/geo/flows (gateways[GW-NG-X00], coverage)",
+    "source": "AML engine over the seeded world (IP country, payment-instrument country, transaction amounts)",
+    "as_of": "2026-10-14T08:00:00+00:00",
+    "fetched": "2026-10-20",
+    "note": "Baked snapshot. The slide reads only this file."
+  },
+  "gateway": {
+    "gateway_id": "GW-NG-X00",
+    "country": "NG",
+    "accounts": 22,
+    "home_countries": [
+      {
+        "iso2": "TH",
+        "accounts": 4
+      },
+      {
+        "iso2": "VN",
+        "accounts": 4
+      },
+      {
+        "iso2": "SG",
+        "accounts": 3
+      },
+      {
+        "iso2": "MY",
+        "accounts": 3
+      },
+      {
+        "iso2": "ID",
+        "accounts": 3
+      },
+      {
+        "iso2": "IN",
+        "accounts": 3
+      },
+      {
+        "iso2": "CO",
+        "accounts": 1
+      },
+      {
+        "iso2": "BR",
+        "accounts": 1
+      }
+    ],
+    "impossible_jumps": 67,
+    "sample_accounts": [
+      "CR11568",
+      "CR22286",
+      "CR23211",
+      "CR29257",
+      "CR29662"
+    ]
+  },
+  "coverage": {
+    "clients": 6000,
+    "mismatch_assessable": 3341,
+    "corridor_assessable": 5068
+  },
+  "hubs_suppressed": 1
+}

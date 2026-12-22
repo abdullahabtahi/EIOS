@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/TestSprite/testsprite-cli/v0.14.0/schemas/plan.schema.json",
+  "projectId": "b2c56ec2-424f-4ed5-a975-1183c5c57fb8",
+  "type": "frontend",
+  "name": "FEIOS Cockpit — Triage Rail Selection & Operational Dossier",
+  "description": "Verifies that selecting an item from the discrepancy-ranked triage rail populates the center dossier column with entity details.",
+  "priority": "p1",
+  "planSteps": [
+    {
+      "type": "action",
+      "description": "Navigate to /cockpit"
+    },
+    {
+      "type": "action",
+      "description": "Click the first alert item in the discrepancy triage rail"
+    },
+    {
+      "type": "assertion",
+      "description": "Verify that the center dossier column updates to display entity details and case summary"
+    },
+    {
+      "type": "assertion",
+      "description": "Verify that the Prepared Brief card or dossier panel is visible"
+    }
+  ]
+}

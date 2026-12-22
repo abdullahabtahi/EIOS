@@ -1,0 +1,22 @@
+{
+ "L1": {
+  "file": "L1.mp3",
+  "file_dur": 6.56,
+  "speech_end": 3.24
+ },
+ "L2": {
+  "file": "L2.mp3",
+  "file_dur": 6.72,
+  "speech_end": 5.12
+ },
+ "L3": {
+  "file": "L3.mp3",
+  "file_dur": 11.12,
+  "speech_end": 9.95
+ },
+ "L4": {
+  "file": "L4.mp3",
+  "file_dur": 7.12,
+  "speech_end": 7.0
+ }
+}

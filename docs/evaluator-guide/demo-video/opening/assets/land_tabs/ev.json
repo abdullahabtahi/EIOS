@@ -1,0 +1,47 @@
+[
+ {
+  "name": "flash",
+  "t": 9.39
+ },
+ {
+  "name": "go",
+  "t": 10.29
+ },
+ {
+  "name": "click",
+  "tab": "Causal inference",
+  "t": 11.79,
+  "bbox": {
+   "x": 505.59375,
+   "y": 253.953125,
+   "width": 448,
+   "height": 46.734375
+  }
+ },
+ {
+  "name": "click",
+  "tab": "Agentic AI",
+  "t": 13.29,
+  "bbox": {
+   "x": 966.390625,
+   "y": 253.953125,
+   "width": 448,
+   "height": 46.734375
+  }
+ },
+ {
+  "name": "click",
+  "tab": "Governed action",
+  "t": 14.79,
+  "bbox": {
+   "x": 1427.1875,
+   "y": 253.953125,
+   "width": 448.015625,
+   "height": 46.734375
+  }
+ },
+ {
+  "name": "end",
+  "t": 16.49
+ }
+]

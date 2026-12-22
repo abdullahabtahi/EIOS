@@ -6,12 +6,12 @@
 
 [![CI](https://github.com/abdullahabtahi/EIOS/actions/workflows/pr.yml/badge.svg)](https://github.com/abdullahabtahi/EIOS/actions/workflows/pr.yml)
 [![CodeQL](https://github.com/abdullahabtahi/EIOS/actions/workflows/codeql.yml/badge.svg)](https://github.com/abdullahabtahi/EIOS/actions/workflows/codeql.yml)
-![Google ADK](https://img.shields.io/badge/Google_ADK-2.11-4285F4?logo=google&logoColor=white)
+![Google ADK](https://img.shields.io/badge/Google_ADK-2.14-4285F4?logo=google&logoColor=white)
 ![Vertex AI](https://img.shields.io/badge/Vertex_AI-Gemini-8E75C2?logo=googlegemini&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs)
 
-[Live demo](https://eios-web-562008989053.us-central1.run.app) · [Who uses it](#who-uses-it) · [Architecture](#architecture) · [Evals](#evaluation-what-we-measured-including-the-misses) · [Quickstart](#quickstart)
+[Case study and demo video](https://abdullahabtahi.github.io/EIOS/) · [Who uses it](#who-uses-it) · [Architecture](#architecture) · [Evals](#evaluation-what-we-measured-including-the-misses) · [Quickstart](#quickstart)
 
 <img src="docs/img/readme-hero.png" alt="EIOS as five layers, from the seeded worlds at the bottom, through ingestion, the governed ontology and the assistant, up to one workstation per role at the top." width="100%">
 
@@ -30,6 +30,10 @@
 | **How does EIOS help?** | It assembles the case from five systems into one cited screen, finds the ring, quotes the rule that applies, and drafts the report. A number appears only if a deterministic engine returned it that turn. |
 | **What does the human do?** | Reviews, edits and decides. Then a *second* person approves. The proposer cannot approve their own action, and the AI has no approve or execute tool at all. |
 | **What happens afterward?** | The approved action is signed with Cloud KMS, expires if nobody acts, and is chained into a ledger that cannot be rewritten. The evidence is sealed so anyone can re-check it. |
+
+<img src="docs/img/readme-case-flow.png" alt="One case in five steps: an alert fires, EIOS builds the case, the investigator decides, a second officer approves because the proposer cannot, and the proof is sealed." width="100%">
+
+<sub>One case from alert to sealed proof. Case CR84920 is engine output on the seeded world; ids and figures are synthetic.</sub>
 
 ---
 
@@ -297,7 +301,7 @@ Google Cloud where trust matters, open source where the numbers are computed.
 
 | | |
 |---|---|
-| **Gen AI** | Google ADK 2.11 · Gemini on Vertex AI · Model Armor · Agent Search · Firestore sessions |
+| **Gen AI** | Google ADK 2.14 · Gemini on Vertex AI · Model Armor · Agent Search · Firestore sessions |
 | **Backend** | Python 3.14 · FastAPI · DuckDB · scikit-learn · NetworkX · Pydantic |
 | **Data and graph** | BigQuery (warm tier) · **BigQuery Graph (GQL)** · Pub/Sub · Parquet |
 | **Frontend and maps** | Next.js 16 · React 19 · Tailwind 4 · deck.gl on the Google Maps JavaScript API · Firebase auth |
@@ -313,7 +317,7 @@ Google services are in **bold**. Versions are the ranges in `pyproject.toml` and
 |---|---|
 | **See** (screens and maps) | Next.js 16.4, React 19.3, TypeScript 5, Tailwind CSS 4, Base UI, Radix UI, lucide-react, class-variance-authority, clsx, tailwind-merge, tw-animate-css, Schibsted Grotesk, deck.gl 9.4 (with its Google Maps overlay), vis.gl React Google Maps, **Google Maps JavaScript API** |
 | **Serve** (APIs and services) | Python 3.14, FastAPI, Starlette, Uvicorn, Pydantic 2, httpx, Node.js 22 |
-| **Think** (agents and models) | **Vertex AI**, **Gemini 3.5 Flash-Lite, 3.5 Flash and 3.8 Flash**, **Agent Search**, Google ADK 2.11, google-genai SDK |
+| **Think** (agents and models) | **Vertex AI**, **Gemini 3.5 Flash-Lite, 3.5 Flash and 3.8 Flash**, **Agent Search**, Google ADK 2.14, google-genai SDK |
 | **Compute** (analytics) | NumPy, SciPy, scikit-learn, pandas, Polars, NetworkX. Methods: ridge regression, IsolationForest, discrete-time hazard, placebo refuters, AIPW |
 | **Data** (stores, streams, graph) | **BigQuery**, **BigQuery Graph**, **Firestore**, **Cloud Storage**, **Pub/Sub**, DuckDB, Apache Parquet, PyArrow, JSON Schema, PyYAML |
 | **Sources** (public data and lists) | IPinfo Lite, Tor exit list, AWS IP ranges, Google Cloud IP ranges, X4BNet VPN and datacenter lists, Overture Maps, FATF lists, EU high-risk list, Basel AML Index, ICIJ Offshore Leaks, World Bank WDI, Natural Earth, five regulatory documents, seeded synthetic worlds (Faker), pycountry |
@@ -376,8 +380,8 @@ specs/                  numbered feature specs
 ## Honest limits
 
 - All transactional data is synthetic. Reference data is real; the cockpit does not currently mark synthetic figures on screen, so do not present this build as production data.
-- The shared reviewer login on the demo is public by design. Only the copilot is rate-limited.
-- The live quality numbers above were measured on `main` at `99f29ba` (2026-10-18), the build deployed to the demo; re-measure after any assistant change.
+- There is no live deployment any more: it was taken down after the hackathon judging. The [case study](https://abdullahabtahi.github.io/EIOS/) has a recorded demo, and the system runs locally (see [Quickstart](#quickstart)).
+- The live quality numbers above were measured on `main` at `99f29ba` (2026-10-18), the build deployed for the judging, on Google ADK 2.11; they were not re-measured after the move to ADK 2.14.
 - Some operations-board lines (RL-2 and RL-7 coverage) report `NOT_MEASURED` on purpose, rather than a green they have not earned.
 
 <div align="center"><sub>MIT License · Built on Google Cloud for the AI Builder Cup</sub></div>
